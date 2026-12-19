@@ -1,12 +1,12 @@
 # SIMLAF
 
-> SIMLAF is an audio software maker founded by H. Domboka. It makes audio plug-ins and virtual instruments for music producers and mix engineers, and is building the SIMLAF 2 DAW. Its live division is SIMLAF Audio, and its store opens on 27 November 2026. Engineered by H. Domboka. Website: https://simlaf.com. Contact: hello@simlaf.com.
+> SIMLAF is an audio software maker founded by H. Domboka. It makes audio plug-ins and virtual instruments for music producers and mix engineers, and is building the SIMLAF 2 DAW. Its live division is SIMLAF Audio. No product is listed or on sale on the site at present: the catalogue was withdrawn on 19 December 2026 and is being rebuilt around the SIMLAF 2 workstation. Engineered by H. Domboka. Website: https://simlaf.com. Contact: hello@simlaf.com.
 
 ## The name
 SIMLAF has no connection with SimLab Soft, which makes 3D visualization and VR software. SIMLAF makes audio plug-ins, virtual instruments and the SIMLAF 2 DAW.
 
 ## What SIMLAF makes
-- **Catalogue:** individual instruments and effects (0 products on 27 November 2026, subject to exact release availability). Previous all-company offers are retired from new sales; existing rights are preserved.
+- **Catalogue:** no products are listed. The catalogue was withdrawn on 19 December 2026 and is being rebuilt around the SIMLAF 2 workstation. Nothing has ever been sold, so no customer rights are affected.
 - **Individual tools:** . Planned USD prices and exact release details are on each product page. The store is closed until opening.
 - **SIMLAF FX:** a suite of stock effects (EQ, compressor, multiband, limiter, reverb, delay and more), zero latency by default.
 - **SIMLAF 2:** a DAW with always-on retrospective recording for audio and MIDI, video for scoring and sound design, and a zero-latency console. Ships December 2026.
